@@ -8,11 +8,11 @@
 
 > **A comprehensive demonstration of cloud infrastructure expertise: deploying scalable static websites on AWS using S3 and CloudFront CDN for global content delivery.**
 
-## 🎯 Project Overview
+## Project Overview
 
 This project showcases **professional cloud architecture skills** by implementing a complete static website hosting solution on Amazon Web Services. The deployment demonstrates modern DevOps practices, cloud-native design patterns, and performance optimization techniques using AWS managed services.
 
-### 🏆 Learning Objectives Achieved
+### Learning Objectives Achieved
 
 ✅ **Cloud Infrastructure Design**: Architected scalable static hosting solution
 ✅ **AWS Services Integration**: Implemented S3 + CloudFront architecture
@@ -20,7 +20,7 @@ This project showcases **professional cloud architecture skills** by implementin
 ✅ **Security Best Practices**: Proper IAM policies and public access controls
 ✅ **Cost Optimization**: Serverless architecture with pay-per-use model
 
-## 📋 Table of Contents
+## Table of Contents
 
 * [Architecture Overview](#architecture-overview)
 * [Technologies & Services](#technologies--services)
@@ -34,7 +34,7 @@ This project showcases **professional cloud architecture skills** by implementin
 * [Best Practices](#best-practices)
 * [Troubleshooting](#troubleshooting)
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 ### Cloud Architecture Diagram
 
@@ -83,21 +83,21 @@ graph TB
 | **Security** | IAM Policies | Access control | Bucket policy for public read |
 | **DNS** | Route 53 (Optional) | Domain management | Custom domain routing |
 
-## 🛠️ Technologies & Services
+## Technologies & Services
 
 ### Core AWS Services
 
 #### **Amazon S3 (Simple Storage Service)**
-* 📦 **Object Storage**: Scalable storage for static web assets
-* 🌐 **Website Hosting**: Built-in static website hosting capabilities
-* 🔒 **Access Control**: Granular permissions and bucket policies
-* 💰 **Cost Effective**: Pay-per-use pricing model
+*  **Object Storage**: Scalable storage for static web assets
+*  **Website Hosting**: Built-in static website hosting capabilities
+*  **Access Control**: Granular permissions and bucket policies
+*  **Cost Effective**: Pay-per-use pricing model
 
 #### **Amazon CloudFront**
-* 🚀 **Global CDN**: 200+ edge locations worldwide
-* ⚡ **Performance**: Sub-100ms latency for cached content
-* 🔐 **Security**: SSL/TLS encryption and DDoS protection
-* 📊 **Analytics**: Real-time metrics and logging
+*  **Global CDN**: 200+ edge locations worldwide
+*  **Performance**: Sub-100ms latency for cached content
+*  **Security**: SSL/TLS encryption and DDoS protection
+*  **Analytics**: Real-time metrics and logging
 
 ### Technology Stack
 
@@ -115,25 +115,25 @@ Cloud Infrastructure:
 └── Route 53       # DNS management (optional)
 ```
 
-## 🌐 Website Features
+##  Website Features
 
 ### Travel Blog Platform
 
 The deployed static website serves as a **comprehensive travel blog platform** featuring:
 
 #### **Content Features**
-* 🗺️ **Destination Guides**: Curated travel destinations with detailed information
-* 📝 **Travel Blog**: Personal travel experiences and recommendations
-* 🤝 **Traveler Connections**: Community features for connecting with fellow travelers
-* 📸 **Photo Galleries**: High-quality travel photography showcase
+*  **Destination Guides**: Curated travel destinations with detailed information
+*  **Travel Blog**: Personal travel experiences and recommendations
+*  **Traveler Connections**: Community features for connecting with fellow travelers
+*  **Photo Galleries**: High-quality travel photography showcase
 
 #### **Technical Features**
-* 📱 **Responsive Design**: Mobile-first approach for all device types
-* ⚡ **Fast Loading**: Optimized assets and CDN delivery
-* 🔍 **SEO Optimized**: Search engine friendly structure
-* 🎨 **Modern UI/UX**: Clean, intuitive user interface
+*  **Responsive Design**: Mobile-first approach for all device types
+*  **Fast Loading**: Optimized assets and CDN delivery
+*  **SEO Optimized**: Search engine friendly structure
+*  **Modern UI/UX**: Clean, intuitive user interface
 
-## 🚀 Implementation Guide
+##  Implementation Guide
 
 ### Prerequisites
 
@@ -188,7 +188,7 @@ aws s3 ls s3://my-126016128427-bucket --recursive
    * SSL certificate: CloudFront default
    * Default root object: `index.html`
 
-## ⚙️ AWS Configuration
+##  AWS Configuration
 
 ### S3 Bucket Configuration
 
@@ -250,46 +250,46 @@ Default Root Object: index.html
 ### Security Measures
 
 #### **Access Control**
-* ✅ **Least Privilege**: Minimal required permissions
-* ✅ **Public Read Only**: No write access to public users
-* ✅ **SSL/TLS**: Encrypted data in transit
-* ✅ **Origin Access Control**: CloudFront-only S3 access
+*  **Least Privilege**: Minimal required permissions
+*  **Public Read Only**: No write access to public users
+*  **SSL/TLS**: Encrypted data in transit
+*  **Origin Access Control**: CloudFront-only S3 access
 
 #### **Monitoring & Logging**
-* 📊 **CloudWatch Metrics**: Real-time performance monitoring
-* 📝 **Access Logs**: Detailed request logging
-* 🚨 **Alerts**: Automated notifications for anomalies
-* 🔍 **Cost Monitoring**: Budget alerts and optimization
+*  **CloudWatch Metrics**: Real-time performance monitoring
+*  **Access Logs**: Detailed request logging
+*  **Alerts**: Automated notifications for anomalies
+*  **Cost Monitoring**: Budget alerts and optimization
 
-## 🌍 Access Methods
+##  Access Methods
 
 The deployed website is accessible through **three distinct endpoints**, each serving different use cases:
 
 ### 1. CloudFront CDN (Recommended)
 ```
-🌐 URL: https://d2dfbe4ff56qly.cloudfront.net/
-🚀 Performance: Global edge locations
-🔒 Security: SSL/TLS encryption
-📊 Analytics: Detailed metrics available
+ URL: https://d2dfbe4ff56qly.cloudfront.net/
+ Performance: Global edge locations
+ Security: SSL/TLS encryption
+ Analytics: Detailed metrics available
 ```
 
 ### 2. S3 Website Endpoint
 ```
-🌐 URL: http://my-126016128427-bucket.s3-website.us-east-2.amazonaws.com/
-📍 Location: US-East-2 region only
-⚡ Performance: Direct S3 access
-🔧 Use Case: Development and testing
+ URL: http://my-126016128427-bucket.s3-website.us-east-2.amazonaws.com/
+ Location: US-East-2 region only
+ Performance: Direct S3 access
+ Use Case: Development and testing
 ```
 
 ### 3. S3 Object URL
 ```
-🌐 URL: https://my-126016128427-bucket.s3.us-east-2.amazonaws.com/index.html
-📦 Type: Direct object access
-🔒 Security: AWS standard SSL
-🛠️ Use Case: API integrations
+ URL: https://my-126016128427-bucket.s3.us-east-2.amazonaws.com/index.html
+ Type: Direct object access
+ Security: AWS standard SSL
+ Use Case: API integrations
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 deploy-static-website-on-aws/
@@ -313,7 +313,7 @@ deploy-static-website-on-aws/
     └── images/                       # Media assets
 ```
 
-## 📸 Screenshots
+## Screenshots
 
 ### AWS Service Overview
 
@@ -399,7 +399,7 @@ deploy-static-website-on-aws/
 * ✅ **Compression**: Automatic gzip compression
 * ✅ **Asset Optimization**: Minified CSS/JS and compressed images
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues & Solutions
 
@@ -440,7 +440,7 @@ aws cloudfront create-invalidation \
 * Use WebP format for modern browsers
 * Implement lazy loading for images
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 ### Cloud Infrastructure
 * **AWS Service Integration**: S3, CloudFront, IAM
@@ -460,21 +460,21 @@ aws cloudfront create-invalidation \
 * **Performance Optimization**: Asset optimization and caching
 * **SEO Implementation**: Search engine optimization techniques
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 ### Advanced Features
-* 🎯 **Custom Domain**: Route 53 DNS configuration
-* 🔒 **SSL Certificate**: AWS Certificate Manager integration
-* 📊 **Analytics**: Google Analytics and AWS CloudWatch insights
-* 🤖 **CI/CD Pipeline**: Automated deployment with GitHub Actions
+*  **Custom Domain**: Route 53 DNS configuration
+*  **SSL Certificate**: AWS Certificate Manager integration
+*  **Analytics**: Google Analytics and AWS CloudWatch insights
+*  **CI/CD Pipeline**: Automated deployment with GitHub Actions
 
 ### Scalability Improvements
-* 🌐 **Multi-Region**: Global content replication
-* 📱 **Progressive Web App**: Service worker implementation
-* 🔍 **Search Functionality**: Elasticsearch integration
-* 💬 **Dynamic Features**: Lambda@Edge for server-side functionality
+*  **Multi-Region**: Global content replication
+*  **Progressive Web App**: Service worker implementation
+*  **Search Functionality**: Elasticsearch integration
+*  **Dynamic Features**: Lambda@Edge for server-side functionality
 
-## 📚 References & Resources
+##  References & Resources
 
 ### Official Documentation
 * [AWS S3 Static Website Hosting](https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html)
@@ -495,17 +495,17 @@ aws cloudfront create-invalidation \
 
 <div align="center">
 
-## 🏆 Project Achievements
+## Project Achievements
 
 ✅ **Successfully deployed** scalable static website on AWS  
 ✅ **Implemented** global CDN for optimal performance  
 ✅ **Configured** security best practices and access controls  
 ✅ **Demonstrated** cloud architecture and DevOps expertise  
 
-**[🌐 View Live Website](http://my-126016128427-bucket.s3-website.us-east-2.amazonaws.com/)** 
-• **[📊 CloudFront Performance](https://d2dfbe4ff56qly.cloudfront.net/)**
+**[ View Live Website](http://my-126016128427-bucket.s3-website.us-east-2.amazonaws.com/)** 
+• **[ CloudFront Performance](https://d2dfbe4ff56qly.cloudfront.net/)**
 
-**[⬆ Back to Top](#deploy-static-website-on-aws-️)**
+**[ Back to Top](#deploy-static-website-on-aws-️)**
 
 *Showcasing cloud infrastructure expertise through practical AWS implementation* ☁️
 
